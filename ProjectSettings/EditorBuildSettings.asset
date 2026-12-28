@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Logo.unity
+    guid: d7fc0bdb18e99314d810b57f8f5918af
+  - enabled: 1
+    path: Assets/Scenes/Title.unity
+    guid: 0bc86243efc83c643a7f3f78bc4b0c73
+  - enabled: 1
+    path: Assets/Scenes/Tutorial.unity
+    guid: abe82c6d077a9b44cb281d35023d1926
+  - enabled: 1
+    path: Assets/Scenes/MainGame.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/GameEnd.unity
+    guid: 2c64e4f24cd5e824b8f51de423ade804
+  m_configObjects: {}
